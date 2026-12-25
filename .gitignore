@@ -1,0 +1,23 @@
+
+# API keys and secrets
+.env
+.streamlit/secrets.toml
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local vector database
+chroma_db/
+
+# VS Code settings
+.vscode/
+
+# Private or uploaded PDF documents
+*.pdf
+
+# Temporary files
+*.log
+.DS_Store
